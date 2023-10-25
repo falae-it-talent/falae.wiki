@@ -2,6 +2,7 @@
 * ## Configurar requisitos da instancia AWS EC2;
 * ## Preparar ambiente da instancia AWS EC2;
 * ## Instalar o Docker/Docker-Compose;
-* 
-***
-## iniciar aplicação dentro da instancia AWS EC2;  
+* ## Iniciar aplicação dentro da instancia AWS EC2;
+
+### Criar a instancia AWS EC2;
+  
