@@ -25,16 +25,31 @@ Nesse tópico irei explicar como configurar o ambiente cloud AWS para o uso do F
 ## Configurar requisitos da instancia AWS EC2
  * Agora já dentro da pagina de configuração iremos seguir alguns passos conforme imagens abaixo:
 
- *  Nomear a instância nova.
+    *  Nomear a instância nova.
+
 ![](https://github.com/falae-it-talent/falae/blob/WIKI/aws4.png) 
+
  *  Agora iremos configurar a imagem de aplicação e de sistema operacional conforme as etapas da imagem:
-![](https://github.com/falae-it-talent/falae/blob/WIKI/aws5.png)
+
 1. Clicar na seta ao lado do texto _Imagem de aplicação e de sistema operacional_;
 2. Selecionar Ubuntu;
 3. Imagem de maquina da Amazon;
 4. Verificar o Sistema Operacional Ubuntu Server e a versão 22.04 LTS;
 5. Qualificado para nível gratuito (essa instância está habilitada para ser usada gratuitamente); 
 
+![](https://github.com/falae-it-talent/falae/blob/WIKI/aws5.png)
+
+ * Logo abaixo na opção  **tipo de instância** escolher o tipo **t2.mciro (Qualificado para nível gratuito)** conforme imagem:
+
+![](https://github.com/falae-it-talent/falae/blob/WIKI/aws6.png)
+
+* Depois basta apenas escolher a capacidade de armazenamento:
+
+![](https://github.com/falae-it-talent/falae/blob/WIKI/aws7png)
+
+* Na aba lateral encontramos a opção de **resumo**, onde podemos validar e conferir todas as opções já selecionadas. Após a checagem clicamos no botão amarelo para executar e subir nossa instância AWS EC2 (Nível Gratuito)
+
+![](https://github.com/falae-it-talent/falae/blob/WIKI/aws8.png)
 
 ### Preparar ambiente da instancia AWS EC2
 > Como preparo tudo para iniciar o serviço aws ............
