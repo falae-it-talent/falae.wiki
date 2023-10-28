@@ -3,7 +3,7 @@ Nesse topico irei explicar como configurar o ambiente cloud AWS para o uso do Fa
 
 ### Criar a instancia AWS EC2
 > Como criar a instancia AWS EC2 ( USANDO O FREE TIER)
-![](C:\Users\Lindemberg\Documents\Lightshot)
+![](C:\Users\Lindemberg\Documents\Lightshot\aws1.png)
 
 
 ### Configurar requisitos da instancia AWS EC2
