@@ -2,7 +2,8 @@
 Nesse topico irei explicar como configurar o ambiente cloud AWS para o uso do FalaÊ, os principais conceitos que precisamos saber e tentar entender
 
 ### Criar a instancia AWS EC2
-> Como criar a instancia AWS EC2 texto tals .....
+> Como criar a instancia AWS EC2 ( USANDO O FREE TIER)
+![](C:\Users\Lindemberg\Documents\Lightshot)
 
 
 ### Configurar requisitos da instancia AWS EC2
