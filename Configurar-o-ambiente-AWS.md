@@ -22,10 +22,10 @@ Nesse tópico irei explicar como configurar o ambiente cloud AWS para o uso do F
 
 
 
-## Configurar requisitos da instancia AWS EC2
- * Agora já dentro da pagina de configuração iremos seguir alguns passos conforme imagens abaixo:
+## Criar um instancia AWS EC2
+ * Agora já dentro da pagina de criação de uma nova instância iremos seguir alguns passos conforme imagens abaixo para fazer a configuração:
 
-    *  Nomear a instância nova.
+    *  Nomear a instância que iremos criar.
 
 ![](https://github.com/falae-it-talent/falae/blob/WIKI/aws4.png) 
 
@@ -43,7 +43,7 @@ Nesse tópico irei explicar como configurar o ambiente cloud AWS para o uso do F
 
 ![](https://github.com/falae-it-talent/falae/blob/WIKI/aws6.png)
 
-* Depois basta apenas escolher a capacidade de armazenamento:
+* Depois basta apenas escolher a capacidade de armazenamento e seguir para o próximo passo.
 
 ![](https://github.com/falae-it-talent/falae/blob/WIKI/aws7png)
 
