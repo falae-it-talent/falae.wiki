@@ -1,5 +1,5 @@
 
-Nesse tópico irei explicar como configurar o ambiente cloud AWS para o uso do FalaÊ, os principais conceitos que precisamos saber e tentar entender
+Nesse tópico irei explicar como configurar o ambiente **CLOUD AWS** para o uso do aplicativo web FalaÊ usando contêineres docker.
 
 ## Como criar a instância AWS EC2 (USANDO O FREE TIER)
 
