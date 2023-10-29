@@ -52,4 +52,20 @@ Nesse tópico irei explicar como configurar o ambiente cloud AWS para o uso do F
 ![](https://github.com/falae-it-talent/falae/blob/WIKI/aws8.png)
 
 ### Preparar ambiente da instancia AWS EC2
-> Como preparo tudo para iniciar o serviço aws ............
+* Após todos esses passos iniciais de criação da instância, iremos instalar preparar todo ambiente dentro dela para receber nossa aplicação, os passos a seguir devem ser seguidos para que toda arquitetura da instância criada possa executar nossa aplicação de forma correta, veja os passos:
+
+1. Fazer UPDATE da instância;
+2. Fazer o UPGRADE da instância;
+3. Instalar o programa  [Git](https://git-scm.com/download/linux);
+4. Instalar o programa [Docker](https://docs.docker.com/engine/install/ubuntu/);
+5. Verifique se todos os passos foram seguidos e se todos esses programas foram instalados corretamente verificando a versão de cada um.
+
+Feito isso encerramos a etapa de criação e configuração do nosso ambiente AWS EC2.
+
+
+### Encerrar instância AWS EC2
+* Como dica de boa pratica não esqueça que no final dos trabalhos encerrar a instância para evitar possíveis cobranças futuras.
+
+![](https://github.com/falae-it-talent/falae/blob/WIKI/aws12.png)
+
+
