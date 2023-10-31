@@ -39,11 +39,18 @@ Configure as variáveis de ambiente com a seguinte sintaxe:
 `FALAE_IMAGES_PATH=<IMAGES_DIRECTORY>`  
 `SECRET_KEY_BASE=<HASH_STRING>` 
 
-> Você pode gerar a hash string através do site: https://tools.keycdn.com/sha256-online-generator 
+> 1. Você pode gerar a hash string através do site: https://tools.keycdn.com/sha256-online-generator  
+> 2. O diretório padrão de imagens é: /images  
+> 3. Deixe a SENDGRID_APIKEY em branco caso não tenha
 
 ### Executando a aplicação:
-Para finalizar execute a aplicação com o comando `docker compose up -d`  
-> Os logs da ap
+Execute a aplicação com o comando: `docker compose up -d`  
+> Os logs da aplicação estão acessíveis com o comando: `docker compose logs -f`
+
+Restaure o dump do banco de dados utilizando o comado: `./restoreDB.sh dump.sql`
+
+Copie o IP de sua instância e acesse a aplicação do falae no navegador:
+![](https://github.com/falae-it-talent/falae/blob/WIKI/falae1.png)
 
 
 
