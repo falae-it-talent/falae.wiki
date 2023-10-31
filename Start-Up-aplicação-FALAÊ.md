@@ -49,7 +49,7 @@ Execute a aplicação com o comando: `docker compose up -d`
 
 Restaure o dump do banco de dados utilizando o comado: `./restoreDB.sh dump.sql`
 
-Copie o IP de sua instância e acesse a aplicação do falae no navegador:
+Copie o IP de sua instância e acesse a aplicação do FalaÊ no navegador:
 ![](https://github.com/falae-it-talent/falae/blob/WIKI/falae1.png)
 
 
