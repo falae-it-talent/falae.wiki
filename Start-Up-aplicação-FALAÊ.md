@@ -30,8 +30,8 @@ Você deverá obter uma saída semelhante a isso:
 Para configurar as variáveis de ambiente crie o arquivo .env com o comando `nano .env`
 Configure as variáveis de ambiente com a seguinte sintaxe:  
 `DB_USER=root`  
-`DB_NAME=falae`
-`DB_PASSWORD=<DB_PASSWORD>`  
+`DB_NAME=falae`  
+`DB_PASSWORD=<DB_PASSWORD>`    
 `DB_HOST=db`  
 `DB_PORT=3306`  
 `RAILS_ENV=development`  
