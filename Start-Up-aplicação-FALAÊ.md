@@ -8,8 +8,8 @@ O primeiro passo para a instalação do Docker no sistema é instalar o reposit�
 ### Instale o repositório do Docker
 `echo "deb [arch="$(dpkg --print-architecture)" signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu "$(. /etc/os-release && echo "$VERSION_CODENAME")" stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null && sudo apt-get update`
 
-### Instale o Docker/Docker Compose
-`sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
+### Instale o Docker/Docker Compose/Git
+`sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin git`
 
 ### Passos pós instalação
 Adicione seu usuário a grupo Docker:
@@ -18,9 +18,12 @@ Adicione seu usuário a grupo Docker:
 Desconecte e conecte novamente na instância e teste sua instalação do Docker com o seguinte comando:
 `docker run hello-world`
 
-## Iniciar aplicação dentro da instancia AWS EC2
-> Iniciando o serviços 
+Você deverá obter uma saída semelhante a isso:
+![](https://github.com/falae-it-talent/falae/blob/WIKI/docker1.png)
 
+## Iniciar aplicação dentro da instancia AWS EC2
+Para iniciar a aplicação do falae em nossa instancia AWS primeiramente clone o repositório do falae:
+`git clone https://github.com/falae-it-talent/falae`
 
 
 
