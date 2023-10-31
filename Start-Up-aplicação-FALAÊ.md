@@ -22,10 +22,28 @@ Você deverá obter uma saída semelhante a isso:
 ![](https://github.com/falae-it-talent/falae/blob/WIKI/docker1.png)
 
 ## Iniciar aplicação dentro da instancia AWS EC2
-Para iniciar a aplicação do falae em nossa instancia AWS primeiramente clone o repositório do falae:
-`git clone https://github.com/falae-it-talent/falae`
+### Para iniciar a aplicação do falae em nossa instancia AWS primeiramente clone o repositório do falae:
+`git clone https://github.com/falae-it-talent/falae`  
+* Agora entre no repositório utilizando o comando: `cd falae`
 
+### Configure as variáveis de ambiente:
+Para configurar as variáveis de ambiente crie o arquivo .env com o comando `nano .env`
+Configure as variáveis de ambiente com a seguinte sintaxe:  
+`DB_USER=root`  
+`DB_NAME=falae`
+`DB_PASSWORD=<DB_PASSWORD>`  
+`DB_HOST=db`  
+`DB_PORT=3306`  
+`RAILS_ENV=development`  
+`SENDGRID_APIKEY=<SENDGRID_KEY>`  
+`FALAE_IMAGES_PATH=<IMAGES_DIRECTORY>`  
+`SECRET_KEY_BASE=<HASH_STRING>` 
 
+> Você pode gerar a hash string através do site: https://tools.keycdn.com/sha256-online-generator 
+
+### Executando a aplicação:
+Para finalizar execute a aplicação com o comando `docker compose up -d`  
+> Os logs da ap
 
 
 
