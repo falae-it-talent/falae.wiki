@@ -22,7 +22,7 @@ Você deverá obter uma saída semelhante a isso:
 ![](https://github.com/falae-it-talent/falae/blob/WIKI/docker1.png)
 
 ## Iniciar aplicação dentro da instancia AWS EC2
-### Para iniciar a aplicação do falae em nossa instancia AWS primeiramente clone o repositório do falae:
+### Para iniciar a aplicação do falae em nossa instancia AWS primeiramente clone o repositório do FalaÊ:
 `git clone https://github.com/falae-it-talent/falae`  
 * Agora entre no repositório utilizando o comando: `cd falae`
 
