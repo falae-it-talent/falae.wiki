@@ -1,0 +1,1 @@
+Como irá ser feito o salvamento das imagens
