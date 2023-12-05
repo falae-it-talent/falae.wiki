@@ -3,7 +3,7 @@
 * docker compose exec app ls -la images
 
 
-####  e como resultado obtemos essas duas pastas, a pasta publica e privada dentro do container.
+###  e como resultado obtemos essas duas pastas, a pasta publica e privada dentro do container.
 
 ![](https://github.com/falae-it-talent/falae/blob/WIKI/1.jpg)
 
