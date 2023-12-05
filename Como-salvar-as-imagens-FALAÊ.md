@@ -3,11 +3,11 @@
 * docker compose exec app ls -la images
 
 
-###  e como resultado obtemos essas duas pastas, a pasta publica e privada dentro do container.
+###  o resultado são essas duas pastas, a pasta publica e privada dentro do container.
 
 ![](https://github.com/falae-it-talent/falae/blob/WIKI/1.jpg)
 
-### Navegando para o diretório privado podemos ver todas as imagens já salvas conforme imagem abaixo
+### Navegando para o diretório privado podemos ver todas as imagens salvas do usuário.
 
 ![](https://github.com/falae-it-talent/falae/blob/WIKI/2.jpg) 
 
