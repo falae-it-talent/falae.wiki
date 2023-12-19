@@ -11,4 +11,6 @@
 * Configuração Ruby
 * Criar arquivo de variáveis
 * Instalar Pacotes Gems
-* Testes      
+* Testes 
+### 04 - PIPELINE C.D 
+*     
